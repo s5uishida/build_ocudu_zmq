@@ -293,7 +293,7 @@ I simply confirmed the operation of the following versions.
 
 ## Changelog (summary)
 
-- [2026.12.26] Updated a list of confirmed versions.
+- [2026.12.26] Changed the build OS to Ubuntu 26.04 and updated a list of confirmed versions.
 - [2026.11.07] Updated a list of confirmed versions.
 - [2026.09.21] Updated a list of confirmed versions.
 - [2026.05.17] Updated a list of confirmed versions.
