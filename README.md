@@ -9,7 +9,7 @@ Please refer to the following for building OCUDU 5G RAN with ZeroMQ.
 The specification of the VM that have been confirmed to work is as follows.
 | OS | CPU (Min) | Memory (Min) | HDD (Min) |
 | --- | --- | --- | --- |
-| Ubuntu 24.04 | 5 | 4GB | 10GB |
+| Ubuntu 26.04 | 5 | 4GB | 10GB |
 
 **4GB or more memory is required to build. And when OCUDU gNodeB is configured with the ZMQ-based RF driver, 5 CPU cores or more are required to start up and accept connections from UEs. This constraint regarding the minimum number of CPU cores may be unique to my environment.**
 
@@ -275,6 +275,7 @@ I simply confirmed the operation of the following versions.
 
 | Version | Commit | Date | Issues |
 | --- | --- | --- | -- |
+| 26.12+ | `1adc8618f39e0413db8957806af32a148579f6b4` | 2026.12.24 | 1 |
 | 26.10+ | `9861d780d1fd25ae546739fdcbbb98dbfc4376bd` | 2026.11.05 | 1 |
 | 26.04+ | `c82434f8937f9a3108581d2525fb2f831e4605e3` | 2026.09.15 | 1 |
 | 26.04+ | `2563975a74baf94db51b4a41d6ff48e945cbb8f7` | 2026.05.12 | 1 |
@@ -292,6 +293,7 @@ I simply confirmed the operation of the following versions.
 
 ## Changelog (summary)
 
+- [2026.12.26] Updated a list of confirmed versions.
 - [2026.11.07] Updated a list of confirmed versions.
 - [2026.09.21] Updated a list of confirmed versions.
 - [2026.05.17] Updated a list of confirmed versions.
